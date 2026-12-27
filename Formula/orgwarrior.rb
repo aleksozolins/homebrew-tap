@@ -5,16 +5,15 @@ class Orgwarrior < Formula
 
   desc "Taskwarrior-style command line and web page for Org mode's agenda"
   homepage "https://github.com/aleksozolins/orgwarrior"
-  url "https://files.pythonhosted.org/packages/source/o/orgwarrior/orgwarrior-0.5.2.tar.gz"
-  sha256 "c6d3f8cb5a29ca43c0ca1be1f8319e1fe9683e578df84cd56539b1c074e3a9eb"
+  url "https://files.pythonhosted.org/packages/source/o/orgwarrior/orgwarrior-0.6.0.tar.gz"
+  sha256 "2794f1586f5223e41e1025de1e39dc8ba611c3f4489d5a3a0d998a169f6d89d5"
   license "GPL-3.0-or-later"
-  revision 1
 
   depends_on "python@3.13"
 
   resource "orgwarrior-web" do
-    url "https://files.pythonhosted.org/packages/source/o/orgwarrior-web/orgwarrior_web-0.6.0.tar.gz"
-    sha256 "a4451fbc765030f709ffff50b56cfd1ffa9d3487d0a8d16c993fcc54711760b1"
+    url "https://files.pythonhosted.org/packages/source/o/orgwarrior-web/orgwarrior_web-0.7.0.tar.gz"
+    sha256 "d883217d7bc6014e815739302e93ba4233fd2e0af238da238579af1a99967b9d"
   end
 
   def install
