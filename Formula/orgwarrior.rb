@@ -8,12 +8,13 @@ class Orgwarrior < Formula
   url "https://files.pythonhosted.org/packages/source/o/orgwarrior/orgwarrior-0.5.2.tar.gz"
   sha256 "c6d3f8cb5a29ca43c0ca1be1f8319e1fe9683e578df84cd56539b1c074e3a9eb"
   license "GPL-3.0-or-later"
+  revision 1
 
   depends_on "python@3.13"
 
   resource "orgwarrior-web" do
-    url "https://files.pythonhosted.org/packages/source/o/orgwarrior-web/orgwarrior_web-0.5.1.tar.gz"
-    sha256 "8a3e876b9a7d6fbe0926ff7db67eba85957ca6cc176fc4f4c97a76e073ff4879"
+    url "https://files.pythonhosted.org/packages/source/o/orgwarrior-web/orgwarrior_web-0.6.0.tar.gz"
+    sha256 "a4451fbc765030f709ffff50b56cfd1ffa9d3487d0a8d16c993fcc54711760b1"
   end
 
   def install
